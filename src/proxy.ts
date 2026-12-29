@@ -22,7 +22,8 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  // Tout sauf l'API, les fichiers internes de Next, les images générées
-  // (Open Graph, icônes) et les fichiers statiques (qui contiennent un point).
-  matcher: ["/((?!api|_next/static|_next/image|opengraph-image|apple-icon|.*\\..*).*)"],
+  // Tout sauf l'API, les pages des cartes de visite (/carte/charck), les fichiers
+  // internes de Next, les images générées (Open Graph, icônes) et les fichiers
+  // statiques (qui contiennent un point).
+  matcher: ["/((?!api|carte/|_next/static|_next/image|opengraph-image|apple-icon|.*\\..*).*)"],
 };
